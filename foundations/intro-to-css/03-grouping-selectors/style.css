@@ -1,1 +1,16 @@
 /* Add CSS Styling */
+
+.likme,
+.nolikme {
+    font-family: Helvetica, 'Times New Roman',  sans-serif;
+    font-size: 28px;
+}
+
+.likme {
+    background-color: rgb(39, 30, 30);
+    color: white;
+}
+
+.nolikme {
+    background-color: rgb(243, 243, 29);
+}
